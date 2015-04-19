@@ -1,4 +1,3 @@
-## API
 
 ```js
 var ZLib = {
