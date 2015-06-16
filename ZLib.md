@@ -21,7 +21,7 @@ options に指定可能な値は以下の通りです。
 
 | keyword                        |                     |
 |--------------------------------|---------------------|
-| options.verify:Boolean = false | チェックサムを計算します |
+| options.verify:Boolean = false | trueでチェックサムを計算します |
 | options.bufferSize:Integer = 0x8000 | デコードバッファサイズ |
 
 
