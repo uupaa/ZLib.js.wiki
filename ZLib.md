@@ -1,4 +1,9 @@
-## API
+# API
+
+ZLib オブジェクトは WebModule 名前空間に配置されています。  
+利用時は `window.WebModule.ZLib.xxx` と記述してください。
+
+
 
 ```js
 var ZLib = {
